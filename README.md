@@ -1,0 +1,1 @@
+A clean, responsive, and accessible registration form built using HTML5. This project demonstrates the use of semantic HTML elements, form validation, and various input types to gather user information.
